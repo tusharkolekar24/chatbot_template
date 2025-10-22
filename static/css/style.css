@@ -1,0 +1,632 @@
+/* static/style.css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+/*-------------------------------------------------------------Sidebar ----------------------------------------------------*/
+.sidenav {
+    width: 15%;
+    height: 100%;
+    padding: 1.2%;
+    background-color: #f4f4f4;
+    border-right: 1px solid #f4f4f4;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.sidenav h1 {
+    /* margin-bottom: 20px;
+    font-size: 24px;
+    color: rgb(99, 99, 233);
+    text-align: center; */
+    font-size: 120%;
+    margin-bottom: 15%;
+    color: rgb(146,146,228);
+    text-align:center;
+}
+
+.sidenav a {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    margin-bottom: 10%;
+    padding: 4%;
+    text-align: left;
+    
+    border: 0.1px solid transparent;
+    background-color: #fff;
+    color: rgb(171, 171, 238);
+    border-color:rgb(171, 171, 238);
+
+    border-radius: 4%;
+    font-size: 100%;
+    text-decoration: none;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.sidenav a:hover {
+    color: #fff;
+    background-color:rgb(171, 171, 238);
+}
+
+.sidenav a i {
+    margin-right: 10%;
+    font-size: 100%;
+    vertical-align: middle;
+}
+
+/* Style for the icon inside the h1 */
+.sidenav h1 i {
+    margin-right: 5%; /* Space between icon and text */
+    font-size: 120%; /* Size of the icon */
+}
+
+/* --------------------------------------------------------- Main ------------------------------------------------------*/
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0%;
+    position: relative;
+    overflow-y: auto;
+    background-color: rgb(233, 237, 247);
+     /* Optional background color background-color: rgb(233, 237, 247); #ede7e7;*/
+}
+
+
+/* Add to static/style.css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.9%;
+    /* background-color: #fff; */
+    background-color: rgb(233, 237, 247);
+    border-radius: 8px;
+    margin-top: 1.25%;
+    margin-left: 1.25%; /* Apply 15px margin to left and right */
+    margin-right: 1.25%;
+    margin-bottom: 1.25%;
+    flex-wrap: wrap;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    flex: 0.5;
+}
+
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-right h1{
+    font-size: 100%; 
+    color: rgb(99, 99, 233);
+    margin-left: 10px;
+}
+
+.navbar-right a {
+    color: rgb(171, 171, 238);
+    text-decoration: none;
+    font-size: 100%;
+    margin-left: 10px;
+}
+
+.navbar-right a:hover {
+    color: #000;
+}
+
+
+/* ------------------------------------------------ Navbar Main Styling ------------------------------------------------*/
+.navbar-content-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    padding: 5px; /* Add padding around the content */
+    margin-bottom: 20px; /* Space below the navbar main */
+}
+
+.navbar-content-container h1{
+    text-align: center;
+    font-size: 30px; 
+    color: rgb(99, 99, 233);
+    margin-top: -25px;
+}
+
+.user-profile{
+    display: flex;
+    align-items: center;
+    margin-top: auto;
+}
+
+.user-profile img {
+    width:25px;
+    height:25px;
+    margin-right: 1.2%;
+    border-radius: 50%;
+}
+
+.user-profile div{
+    font-size: 16px;
+}
+
+.loader{
+    display: none;
+    margin: 5px 0;
+    font-style: italic;
+    color:gray;
+}
+/*---------------------------------------------------------------BOT-------------------------------------------------------------*/
+.main-container{
+    width: 80%;
+    margin: 20px auto;
+    /* background: white; */
+    padding: 15px;
+    border-radius: 10px;
+    /* box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); */
+    min-height: 25vh;
+}
+
+
+.text-info {
+    
+    width: 100%;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    height: 110px;
+    margin: 0px auto;
+    margin-top: 0.%;
+}
+
+.text-info h1{
+    text-align: left;
+    font-size: 100%;
+    padding: 0.4%;
+    margin-left: 1.9%;
+    color: rgb(146, 146, 228);
+}
+
+.text-info textarea {
+    
+    height: 70px;
+    font-size: 90%;
+    border-radius: 0.1%;
+    width:95%;
+
+    resize: vertical;
+    box-sizing: border-box;
+    outline: none;
+    display: block;       /* Make it a block element */
+    margin: 0 auto;       /* Horizontally center */
+
+    padding:1%;
+    
+    background-color: rgba(250, 248, 248, 0.3);  /* Light gray background */
+    color: rgb(63, 63, 160);
+}
+
+.text-info textarea:focus {
+    border-color:  rgb(197, 205, 222); /* Optional background color #e0e0e0*/;
+    box-shadow: 0 0 5px rgb(197, 205, 222);
+}
+
+.text-info button {
+    background:#fff;
+    color:  rgb(171, 171, 238);
+    border: none;
+    padding: 8px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: fit-content;
+    width: 22%;
+    margin-left: 20px;
+    margin-top: 12px;
+}
+
+.text-info button.active-btn{
+    background: rgb(171, 171, 238);
+    color: #fff;
+}
+
+.text-info button:hover {
+    background-color: rgb(143, 143, 200);
+    color:  rgb(251, 251, 251);
+    border-color: rgb(178, 178, 237);
+}
+
+.hidden-btn{
+    display: none;
+}
+
+.section-btn{
+    display: flex;
+    gap:5px;
+    margin-bottom: 5px;
+}
+
+.chat-box {
+ margin-bottom: 40px;
+ margin-top: -40px;
+}
+
+.message-row {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+    
+}
+
+.user-row {
+    justify-content: flex-end;
+    display: flex;
+    width: 100%; /* Make sure it fills the full container width */
+}
+
+.bot-row {
+    justify-content: flex-start;
+    display: flex;
+    width: 100%; /* Make sure it fills the full container width */
+}
+
+.user-row .text {
+    background-color: #f4f3f1;
+    color: black;
+    padding: 0.67% 1%;
+    border-radius: 1vw;
+    margin-left: 8px;
+    white-space: pre-wrap;
+    margin-top: 2.2%;
+    margin-bottom: 1.8%;
+    line-height: 1.5;
+    width:auto;
+    overflow-x: auto;
+    font-size: 85.5%;
+}
+
+.bot-row .text {
+    background-color: #f4f3f1;
+    color: black;
+    padding: 0.67% 1%;
+    border-radius: 1vw;
+   
+    word-spacing: 1.5px;
+    word-wrap: break-word;
+
+    margin-left: 8px;
+    margin-bottom: 1.5px;
+    line-height: 1vw;
+    width:auto;
+    overflow-x: auto;
+    font-size: 85.5%;
+}
+
+.emoji, .emoji1 {
+    font-size: 100%;
+}
+
+.resolution-image{
+    display: block;
+    margin: 0 auto;
+    max-width: 70%;
+    max-height: 280px;
+    padding:10px;
+    object-fit: contain;
+    border-radius: 6px;
+    font-family: inherit;
+    line-height: 1.5;
+}
+
+.feedback button{
+    font-size: 100%;
+    height   : 2%;
+    width    :60%;
+}
+
+.modal-content{
+    width:70%;
+    box-shadow:0 0 30px rgba(12,12,12,0.3);
+    height: 110px;
+    margin: 0px auto;
+    margin-top: 0.%;
+    position: relative;
+    margin-bottom: 5%;
+}
+
+.close{
+    position:absolute;
+    top:1%;
+    right: 1%;
+    font-size:100%;
+    font-weight: bold;
+    cursor:pointer;
+    color:#666;
+}
+
+.close:hover{
+    color : rgb(11,10,10);
+}
+
+.modal-content h3{
+    text-align: left;
+    font-size: 100%;
+    padding: 1.25%;
+    margin-left: 2%;
+    color: rgb(146,146,228);
+}
+
+.modal-content textarea{
+    height: 40px;
+    font-size: 90%;
+    border-radius: 0.1%;
+    width:93%;
+    resize: vertical;
+    box-sizing: border-box;
+    outline: none;
+    display: block;
+    margin: 0 auto;
+    padding : 1%;
+    background-color: rgba(250,248,248,0.3);
+    color: rgb(63,63,160);
+}
+.modal-content button{
+    background: rgb(171,171,238);
+    color : rgb(46,46,176);
+    border: none;
+    padding: 0.5% 0.5%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size:87.5%;
+    width: fit-content;
+    width: 15%;
+    margin-left: 3.5%;
+    margin-top: 0.25%;
+}
+
+/*-------------------------------------------------------------Footer info ----------------------------------------------------*/
+/* Footer Styling */
+.footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 0.9%; 
+
+    margin-top: 1.25%;
+    margin-left: 1.25%;
+    margin-right: 1.25%;
+    margin-bottom: 1.25%;
+
+    border-top: 1px solid #e7e7e8;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+    position: relative; /* Ensure footer is positioned correctly */
+    flex-shrink: 0; /* Prevent shrinking in flex layout */
+
+}
+
+.footer-content {
+    /* max-width: 1200px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    margin-right: 10px;
+    
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+.footer-content p {
+   font-size: 100%;
+}
+
+/* Media Queries for Responsive Design */
+@media (min-width: 1280px) and (max-width: 6200px){
+
+    .sidenav a {
+      font-size: clamp(100%, 1.2vw, 400%);
+    }
+
+    .sidenav h1 {
+      font-size: clamp(120%, 1.575vw, 500%);
+    }
+
+    .sidenav a i {
+      font-size: clamp(100%, 1.875vw, 500%);
+    }
+
+    .navbar {
+      padding: clamp(0.9%, 0.9vw, 2%);
+    }
+
+    .navbar-right h1 {
+      font-size: clamp(100%, 1.2vw, 500%);
+    }
+
+    .navbar-right a {
+      font-size: clamp(100%, 1.2vw, 500%);
+      margin-left: clamp(10px, 1vw, 30px);
+    }
+
+    .user-profile img {
+      width: clamp(25px, 1.575vw, 200px);
+      height: clamp(25px, 1.575vw, 200px);
+    }
+
+    .footer-content p{
+       font-size : clamp(100%, 1.2vw, 500%); 
+    }
+
+    .emoji, .emoji1{
+        font-size: clamp(100%, 1.9vw, 500%);
+    }
+
+    .text-info{
+        height: clamp(110px, 8vw, 350px);
+    }
+
+    .text-info h1{
+        font-size: clamp(100%, 1.2vw, 500%);
+    }
+
+    .text-info textarea{
+        height : clamp(70px, 5vw, 200px);
+        font-size: clamp(90%, 1.2vw, 490%);
+    }
+    
+    .modal-content textarea{
+        height: clamp(40px, 3.25vw, 125px);
+        font-size: clamp(90%, 1.2vw, 300%);
+    }
+
+    .text-info textarea h1{
+        font-size: clamp(90%, 1.2vw, 490%);
+    }
+
+    .user-row .text, .bot-row .text{
+        font-size:clamp(85.5%, 1.0vw, 400%);
+    }
+
+    .close{
+        font-size: clamp(100%,1.8vw, 500%);
+    }
+
+    .feedback button{
+        font-size: clamp(100%, 1.8vw, 500%);
+        height   : clamp(2%, 1.8vw, 500%);
+        width    : clamp(60%, 1.2vw, 500%);
+    }
+
+    .modal-content{
+        height: clamp(110px, 8vw, 350px);
+    }
+
+    .modal-content h3{
+        font-size: clamp(100%, 1.25vw, 500%);
+    }
+
+    .modal-content button{
+        font-size: clamp(87.5%, 1.12vw, 300%);
+    }
+}
+
+
+/* Media Queries for Responsive Design */
+@media (min-width: 244px) and (max-width: 1280px){
+
+    .sidenav a {
+      font-size: clamp(10%, 1.25vw, 120%);
+    }
+
+    .sidenav h1 {
+      font-size: clamp(25%, 1.95vw, 120%);
+    }
+
+    .sidenav a i {
+      font-size: clamp(10%, 1.25vw, 100%);
+    }
+
+    /* .navbar {
+      padding: clamp(0.9%, 0.9vw, 2%);
+    } */
+
+    .navbar-right h1 {
+      font-size: clamp(10%, 1.2vw, 100%);
+    }
+
+    .navbar-right a {
+      font-size: clamp(10%, 1.2vw, 100%);
+      margin-left: clamp(1px, 1vw, 10px);
+    }
+
+    .user-profile img {
+      width: clamp(2.5px, 1.575vw, 25px);
+      height: clamp(2.5px, 1.575vw, 25px);
+    }
+
+    .footer-content p{
+       font-size : clamp(10%, 1.2vw, 100%); 
+    }
+
+    .text-info, .modal-content{
+        height: clamp(10px, 8vw, 110px);
+    }
+
+
+    .text-info h1{
+        font-size: clamp(10%, 1.2vw, 100%);
+    }
+
+    .text-info textarea{
+        height : clamp(10px, 5vw, 70px);
+        font-size: clamp(9%, 1.2vw, 90%);
+    }
+
+    .emoji, .emoji1{
+        font-size: clamp(20%, 1.9vw, 180%);
+    }
+    
+    .user-row .text, .bot-row .text{
+       font-size: clamp(20%, 1.0vw, 85.5%);
+    }
+
+    /* .modal-content textarea{
+        height: clamp(40px, 3.25vw, 125px);
+        font-size: clamp(90%, 1.2vw, 300%);
+    } */
+
+    /* .text-info textarea h1{
+        font-size: clamp(90%, 1.2vw, 490%);
+    }
+
+    .user-row .text, .bot-row text{
+        font-size:clamp(85.5%, 1.25vw, 400%);
+    } */
+
+    .feedback button{
+        font-size: clamp(20%, 1.8vw, 100%);
+    }
+
+    .close{
+        font-size: clamp(10%,1.8vw, 100%);
+    }
+
+    /* .model-content{
+        height: clamp(110px, 8vw, 350px);
+    } */
+
+    .modal-content h3{
+        font-size: clamp(10%, 1.25vw, 100%);
+    }
+
+    .modal-content textarea{
+            height: clamp(4px, 3.25vw, 40px);
+            font-size: clamp(9%, 1.2vw, 90%);
+    }
+    .modal-content button{
+        font-size: clamp(8.75%, 1.12vw, 87.50%);
+    }
+}
